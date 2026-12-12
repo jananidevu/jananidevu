@@ -27,7 +27,7 @@ just in a notebook.
 
 | Project | What it answers | Tools |
 |---|---|---|
-| [**Victorian Retail Demand & Peak-Season Planning**](https://github.com/jananidevu/victoria-retail-supply-chain) | When should a Melbourne warehouse hire, ramp up and schedule leave? 40+ years of ABS retail data show that the peak now starts in October, with apparel DCs seeing about +35% outbound volume in November. | Python, pandas, statsmodels, forecasting |
+| [**Victorian Retail Demand & Peak-Season Workforce Planning**](https://github.com/jananidevu/victoria-retail-supply-chain) | How many pickers does a Melbourne DC need each week, and when should it hire for Black Friday? Uses 43 years of ABS data, back-tested forecasts and a costed weekly labour plan (about 7% cheaper than reactive hiring), plus an interactive planning app. | Python, statsmodels, Streamlit, pytest |
 
 *More projects on healthcare analytics, SQL and customer analytics coming soon.*
 
