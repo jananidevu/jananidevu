@@ -28,8 +28,9 @@ just in a notebook.
 | Project | What it answers | Tools |
 |---|---|---|
 | [**Victorian Retail Demand & Peak-Season Workforce Planning**](https://github.com/jananidevu/victoria-retail-supply-chain) | How many pickers does a Melbourne DC need each week, and when should it hire for Black Friday? Uses 43 years of ABS data, 120 Port of Melbourne trade reports, back-tested forecasts and a costed weekly labour plan (about 7% cheaper than reactive hiring), plus an interactive planning app. | Python, statsmodels, Streamlit, pytest |
+| [**Where Do Victorian Public Hospitals Get Stuck?**](https://github.com/jananidevu/victoria-hospital-performance) | A patient-flow analysis of 40 Victorian EDs over 15 years (AIHW MyHospitals API). ED load grew 60% while arrivals grew 18%: the bottleneck is getting admitted patients into ward beds. Includes peer benchmarking, k-means archetypes and an interactive explorer. | Python, pandas, Streamlit, pytest |
 
-*More projects on healthcare analytics, SQL and customer analytics coming soon.*
+*More projects on SQL and customer analytics coming soon.*
 
 ---
 
