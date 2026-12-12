@@ -1,0 +1,47 @@
+## Hi, I'm Janani 👋
+
+**Data analyst · Master of Data Science (RMIT University, 2026) · Melbourne, Australia**
+
+I turn messy real-world data into decisions people can act on. My background mixes data science study,
+an industry analytics project in the Australian hospital sector, and hands-on experience in a retail
+distribution centre. So I like problems where the numbers have to make sense on the warehouse floor, not
+just in a notebook.
+
+🔎 **Open to graduate and junior Data Analyst roles in Melbourne** (available from January 2027)
+
+---
+
+### 🛠️ Skills
+
+| Area | Tools |
+|---|---|
+| Analysis & modelling | Python (pandas, NumPy, scikit-learn, statsmodels), R |
+| Data & querying | SQL (SQLite), Excel |
+| Visualisation & BI | Power BI, Matplotlib, Seaborn |
+| Methods | Data cleaning, EDA, time-series forecasting, regression, classification |
+| Workflow | Jupyter, VS Code, Git & GitHub |
+
+---
+
+### 📊 Featured projects
+
+| Project | What it answers | Tools |
+|---|---|---|
+| [**Victorian Retail Demand & Peak-Season Planning**](https://github.com/jananidevu/victoria-retail-supply-chain) | When should a Melbourne warehouse hire, ramp up and schedule leave? 40+ years of ABS retail data show that the peak now starts in October, with apparel DCs seeing about +35% outbound volume in November. | Python, pandas, statsmodels, forecasting |
+
+*More projects on healthcare analytics, SQL and customer analytics coming soon.*
+
+---
+
+### 🎓 Education & experience
+
+- **Master of Data Science**, RMIT University, Melbourne (2025–2026)
+- **Industry project with Medibank:** *AI-Driven Analysis of Australian Hospital Sector Data* (final-year capstone)
+- **Warehouse operations:** part-time in a retail distribution centre, Melbourne (current)
+
+---
+
+### 📫 Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Janani%20Devu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/janani-devu-861b84224)
+[![Email](https://img.shields.io/badge/Email-jananidevu%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:jananidevu@gmail.com)
